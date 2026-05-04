@@ -1,4 +1,4 @@
-import Banner from "@/components/home/banner";
+
 import TopFoods from "@/components/home/top-foods";
 import { Spinner } from "@heroui/react";
 import { Suspense } from "react";
@@ -13,7 +13,7 @@ const getTopFoods = async () => {
 export default function Home() {
   return (
     <div className="space-y-10">
-      <Banner />
+      
       <Suspense
         fallback={
           <div className="flex flex-col items-center gap-2">
